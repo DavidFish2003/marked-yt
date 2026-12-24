@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "",
+  "outputDirectory": "public",
+  "functions": { "api/*.js": { "maxDuration": 300 } },
+  "rewrites": [
+    { "source": "/q/:id", "destination": "/index.html" },
+    { "source": "/r/:id", "destination": "/index.html" }
+  ]
+}
